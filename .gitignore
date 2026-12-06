@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, models, and training outputs (too large for git)
+data/
+checkpoints/
+*.pt
+*.safetensors
+*.parquet
+scripts/ch03-build-tokenizer/output/*
+!scripts/ch03-build-tokenizer/output/.gitkeep
+
+# Experiment tracking
+trackio/
+.trackio/
+
+# Secrets
+.env
